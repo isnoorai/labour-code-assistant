@@ -37,7 +37,7 @@ Without documents the model invents article numbers: it answered "20 days of lea
 
 **English questions** are searched in the Russian text (cross-lingual search). Hit@5 went from 62% (V3) to 68% (V5), and to 75% with V4, although no English was used in fine-tuning.
 
-Full experiments: [Kaggle notebook](KAGGLE_LINK).
+Full experiments: https://www.kaggle.com/code/isnoorai/nuraiym-aidaraly-rag-final
 
 **What worked:** fine-tuning on 18,487 articles from *other* laws helped Kazakh most (MRR +0.12 for V5 vs V3, bootstrap 95% interval 0.04 to 0.19). For Russian the MRR gain is too small to be sure.
 **What did not:** adding keyword search on top (V6) made Russian worse.
