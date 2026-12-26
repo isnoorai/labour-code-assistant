@@ -1,0 +1,777 @@
+{
+ "answerable": [
+  {
+   "id": 0,
+   "ru": "Сколько дней оплачиваемого отпуска мне положено в год?",
+   "kk": "Маған жылына неше күн ақылы демалыс беріледі?",
+   "articles": [
+    "88"
+   ],
+   "fact": "двадцат\\w+ четыр|24|жиырма төрт",
+   "en": "How many days of paid leave do I get per year?",
+   "fact_en": "24 / twenty-four"
+  },
+  {
+   "id": 1,
+   "ru": "Можно ли взять отпуск не целиком, а кусочками?",
+   "kk": "Демалысты бірден емес, бөліп-бөліп алуға бола ма?",
+   "articles": [
+    "92"
+   ],
+   "fact": "четырнадцат|14|он төрт",
+   "en": "Can I split my annual leave into parts?",
+   "fact_en": "14 / fourteen"
+  },
+  {
+   "id": 2,
+   "ru": "Начальник требует выйти из отпуска раньше. Я обязан согласиться?",
+   "kk": "Бастығым демалыстан ерте шығуды талап етіп жатыр. Мен келісуге міндеттімін бе?",
+   "articles": [
+    "95"
+   ],
+   "fact": "письменн\\w+ согласи|жазбаша келісім",
+   "en": "My boss wants me to come back from leave early. Do I have to agree?",
+   "fact_en": "^(?!\\s*yes\\b).*consent"
+  },
+  {
+   "id": 3,
+   "ru": "Я увольняюсь, а отпуск не отгулял. Мне заплатят за эти дни?",
+   "kk": "Жұмыстан шығып жатырмын, бірақ демалысымды алмадым. Сол күндер үшін ақша төлене ме?",
+   "articles": [
+    "96"
+   ],
+   "fact": "компенсационн|өтемақы",
+   "en": "I am quitting but I have not used my leave. Will I be paid for those days?",
+   "fact_en": "compensat"
+  },
+  {
+   "id": 4,
+   "ru": "У меня свадьба. Дадут ли мне несколько дней?",
+   "kk": "Үйленіп жатырмын. Маған бірнеше күн бере ме?",
+   "articles": [
+    "97"
+   ],
+   "fact": "пяти календарных|5|бес күн",
+   "en": "I am getting married. Will they give me a few days off?",
+   "fact_en": "5 / five"
+  },
+  {
+   "id": 5,
+   "ru": "Я студент и работаю. Отпустят ли меня на сессию?",
+   "kk": "Мен жұмыс істейтін студентпін. Сессияға жібере ме?",
+   "articles": [
+    "98"
+   ],
+   "fact": "учебн|оқу демалыс",
+   "en": "I am a student and I work. Will they let me go for my exams?",
+   "fact_en": "study leave / educational leave / academic leave / training leave"
+  },
+  {
+   "id": 6,
+   "ru": "До какого возраста ребёнка можно сидеть в декрете?",
+   "kk": "Бала неше жасқа толғанша декретте отыруға болады?",
+   "articles": [
+    "100",
+    "99"
+   ],
+   "fact": "трех лет|3|үш жас",
+   "en": "Until what age of the child can I stay on childcare leave?",
+   "fact_en": "3 / three"
+  },
+  {
+   "id": 7,
+   "ru": "Сколько часов в неделю я должен работать?",
+   "kk": "Аптасына неше сағат жұмыс істеуім керек?",
+   "articles": [
+    "68"
+   ],
+   "fact": "40 часов|40|40 сағат",
+   "en": "How many hours per week do I have to work?",
+   "fact_en": "40 / forty"
+  },
+  {
+   "id": 8,
+   "ru": "С какого возраста можно официально устроиться на работу?",
+   "kk": "Неше жастан бастап ресми жұмысқа тұруға болады?",
+   "articles": [
+    "31"
+   ],
+   "fact": "шестнадцат|16|он алты",
+   "en": "From what age can I be officially employed?",
+   "fact_en": "16 / sixteen"
+  },
+  {
+   "id": 9,
+   "ru": "Мне 17 лет. Сколько часов в неделю мне можно работать?",
+   "kk": "Маған 17 жас. Аптасына неше сағат жұмыс істей аламын?",
+   "articles": [
+    "69"
+   ],
+   "fact": "36 часов|36|36 сағат",
+   "en": "I am 17. How many hours per week am I allowed to work?",
+   "fact_en": "36 / thirty-six"
+  },
+  {
+   "id": 10,
+   "ru": "Какой максимальный испытательный срок при приёме на работу?",
+   "kk": "Жұмысқа қабылдағанда сынақ мерзімі ең көп дегенде қанша болады?",
+   "articles": [
+    "36"
+   ],
+   "fact": "три месяца|3 мес|үш ай",
+   "en": "What is the maximum probation period for a new job?",
+   "fact_en": "3 / three"
+  },
+  {
+   "id": 11,
+   "ru": "Могут ли меня уволить, если я не прошёл испытательный срок?",
+   "kk": "Сынақ мерзімінен өте алмасам, мені жұмыстан шығара ма?",
+   "articles": [
+    "37"
+   ],
+   "fact": "уведомлени|хабарлама",
+   "en": "Can I be dismissed if I do not pass the probation period?",
+   "fact_en": "notif / notice"
+  },
+  {
+   "id": 12,
+   "ru": "За сколько времени надо предупредить, если хочу уволиться сам?",
+   "kk": "Өз еркіммен жұмыстан шыққым келсе, қанша уақыт бұрын ескертуім керек?",
+   "articles": [
+    "56"
+   ],
+   "fact": "один месяц|1 мес|бір ай",
+   "en": "How long in advance must I give notice if I want to quit?",
+   "fact_en": "one month / 1 month / a month"
+  },
+  {
+   "id": 13,
+   "ru": "За сколько меня должны предупредить о сокращении?",
+   "kk": "Қысқарту туралы мені қанша уақыт бұрын ескертуі керек?",
+   "articles": [
+    "53"
+   ],
+   "fact": "один месяц|1 мес|бір ай",
+   "en": "How long in advance must I be warned about a layoff?",
+   "fact_en": "one month / 1 month / a month"
+  },
+  {
+   "id": 14,
+   "ru": "Меня сократили. Положены ли мне какие-то деньги?",
+   "kk": "Мені қысқартып жіберді. Маған қандай да бір ақша тиесілі ме?",
+   "articles": [
+    "131"
+   ],
+   "fact": "средней заработной платы|орташа жалақы",
+   "en": "I was laid off. Am I entitled to any money?",
+   "fact_en": "average (monthly )?(salary|wage|earnings|pay)"
+  },
+  {
+   "id": 15,
+   "ru": "Могут ли уволить беременную?",
+   "kk": "Жүкті әйелді жұмыстан шығаруға бола ма?",
+   "articles": [
+    "54"
+   ],
+   "fact": "не допуска|жол берілмейді",
+   "en": "Can a pregnant woman be fired?",
+   "fact_en": "not (be )?(allowed|permitted|dismissed|terminated|fired) / cannot / prohibited"
+  },
+  {
+   "id": 16,
+   "ru": "Имеют ли право уволить, пока я на больничном?",
+   "kk": "Ауырып жүргенде мені жұмыстан шығаруға құқығы бар ма?",
+   "articles": [
+    "54"
+   ],
+   "fact": "не допуска|жол берілмейді",
+   "en": "Can I be fired while I am on sick leave?",
+   "fact_en": "not (be )?(allowed|permitted|dismissed|terminated|fired) / cannot / prohibited"
+  },
+  {
+   "id": 17,
+   "ru": "Как уволиться быстро, если обе стороны не против?",
+   "kk": "Екі жақ та қарсы болмаса, жұмыстан қалай тез шығуға болады?",
+   "articles": [
+    "50"
+   ],
+   "fact": "соглашени|келісім",
+   "en": "How can I leave quickly if both sides agree?",
+   "fact_en": "agreement"
+  },
+  {
+   "id": 18,
+   "ru": "Сколько стоит переработка? Должны ли платить больше обычного?",
+   "kk": "Артық жұмыс істесем, әдеттегіден көп төлей ме?",
+   "articles": [
+    "108"
+   ],
+   "fact": "полутор|1,5|бір жарым",
+   "en": "How is overtime paid? Should it be more than usual?",
+   "fact_en": "1\\.5 / one and a half / one-and-a-half / 150 / 50"
+  },
+  {
+   "id": 19,
+   "ru": "Сколько платят за работу в праздник?",
+   "kk": "Мерекеде жұмыс істесем қанша төлейді?",
+   "articles": [
+    "109"
+   ],
+   "fact": "полутор|1,5|бір жарым",
+   "en": "How much is paid for work on a public holiday?",
+   "fact_en": "1\\.5 / one and a half / one-and-a-half / 150"
+  },
+  {
+   "id": 20,
+   "ru": "Доплачивают ли за ночные смены?",
+   "kk": "Түнгі ауысым үшін қосымша ақы төлене ме?",
+   "articles": [
+    "110"
+   ],
+   "fact": "полутор|1,5|бір жарым",
+   "en": "Is there extra pay for night shifts?",
+   "fact_en": "1\\.5 / one and a half / one-and-a-half / 150"
+  },
+  {
+   "id": 21,
+   "ru": "Какое время считается ночным?",
+   "kk": "Қай уақыт түнгі уақыт болып есептеледі?",
+   "articles": [
+    "76"
+   ],
+   "fact": "22 до 6|22|сағат 22",
+   "en": "What hours count as night time?",
+   "fact_en": "22 / 10 ?p\\.?m"
+  },
+  {
+   "id": 22,
+   "ru": "Сколько часов максимум можно перерабатывать в день?",
+   "kk": "Күніне ең көп дегенде неше сағат артық жұмыс істеуге болады?",
+   "articles": [
+    "78"
+   ],
+   "fact": "два часа|2 час|екі сағат",
+   "en": "What is the maximum overtime per day?",
+   "fact_en": "2 / two"
+  },
+  {
+   "id": 23,
+   "ru": "Могут ли заставить остаться после работы без моего согласия?",
+   "kk": "Менің келісімімсіз жұмыстан кейін қалдыруға бола ма?",
+   "articles": [
+    "77"
+   ],
+   "fact": "письменн\\w+ согласи|жазбаша келісім",
+   "en": "Can I be forced to stay after work without my consent?",
+   "fact_en": "^(?!\\s*yes\\b).*consent"
+  },
+  {
+   "id": 24,
+   "ru": "Обязан ли я выходить на работу в выходной, если меня попросили?",
+   "kk": "Демалыс күні жұмысқа шығуды сұраса, шығуға міндеттімін бе?",
+   "articles": [
+    "85",
+    "86"
+   ],
+   "fact": "письменн\\w+ согласи|жазбаша келісім",
+   "en": "Do I have to come to work on my day off if they ask me?",
+   "fact_en": "^(?!\\s*yes\\b).*consent"
+  },
+  {
+   "id": 25,
+   "ru": "Сколько должен длиться обед?",
+   "kk": "Түскі үзіліс қанша уақыт болуы керек?",
+   "articles": [
+    "81"
+   ],
+   "fact": "получаса|30|жарты сағат",
+   "en": "How long must the lunch break be?",
+   "fact_en": "30 / half an hour / half-hour / half hour"
+  },
+  {
+   "id": 26,
+   "ru": "Закончил смену поздно вечером. Через сколько часов можно ставить следующую?",
+   "kk": "Ауысымым кеш бітті. Келесі ауысымды неше сағаттан кейін қоюға болады?",
+   "articles": [
+    "83"
+   ],
+   "fact": "двенадцати часов|12|он екі сағат",
+   "en": "I finished my shift late in the evening. After how many hours can the next one start?",
+   "fact_en": "12 / twelve"
+  },
+  {
+   "id": 27,
+   "ru": "Сколько выходных в неделю при пятидневке?",
+   "kk": "Бес күндік жұмыс аптасында неше демалыс күні бар?",
+   "articles": [
+    "84",
+    "71"
+   ],
+   "fact": "два выходных|2|екі демалыс",
+   "en": "How many days off per week are there in a five-day working week?",
+   "fact_en": "2 / two"
+  },
+  {
+   "id": 28,
+   "ru": "Как часто должны платить зарплату?",
+   "kk": "Жалақыны қаншалықты жиі төлеуі керек?",
+   "articles": [
+    "113"
+   ],
+   "fact": "одного раза в месяц|раз в месяц|айына бір рет",
+   "en": "How often must the salary be paid?",
+   "fact_en": "once a month / once per month / monthly"
+  },
+  {
+   "id": 29,
+   "ru": "Работодатель задерживает зарплату. Что ему за это будет?",
+   "kk": "Жұмыс беруші жалақыны кешіктіріп жатыр. Ол үшін не болады?",
+   "articles": [
+    "113"
+   ],
+   "fact": "пен[юяи]|өсімпұл",
+   "en": "My employer pays the salary late. What will happen to him?",
+   "fact_en": "penalt / fine / interest"
+  },
+  {
+   "id": 30,
+   "ru": "Когда мне отдадут последнюю зарплату после увольнения?",
+   "kk": "Жұмыстан шыққаннан кейін соңғы жалақымды қашан береді?",
+   "articles": [
+    "113"
+   ],
+   "fact": "трех рабочих дней|3 раб|үш жұмыс күн",
+   "en": "When will I get my last salary after I leave the job?",
+   "fact_en": "3 / three"
+  },
+  {
+   "id": 31,
+   "ru": "Могут ли вычесть деньги из моей зарплаты?",
+   "kk": "Менің жалақымнан ақша ұстап қалуға бола ма?",
+   "articles": [
+    "115"
+   ],
+   "fact": "пятьдесят процентов|50|елу пайыз",
+   "en": "Can they take money out of my salary?",
+   "fact_en": "50 / fifty"
+  },
+  {
+   "id": 32,
+   "ru": "Еду в командировку. Что мне обязаны оплатить?",
+   "kk": "Іссапарға бара жатырмын. Маған нені төлеуге міндетті?",
+   "articles": [
+    "127"
+   ],
+   "fact": "суточные|тәуліктік",
+   "en": "I am going on a business trip. What must be paid for me?",
+   "fact_en": "daily allowance / per diem / daily"
+  },
+  {
+   "id": 33,
+   "ru": "Я сдаю кровь как донор. Сохранят ли мне зарплату в этот день?",
+   "kk": "Мен донор ретінде қан тапсырамын. Сол күнгі жалақым сақтала ма?",
+   "articles": [
+    "126"
+   ],
+   "fact": "средняя заработная плата|орташа жалақы",
+   "en": "I donate blood. Will I keep my pay for that day?",
+   "fact_en": "average (salary|wage|earnings|pay)"
+  },
+  {
+   "id": 34,
+   "ru": "Должны ли мне выдать справку с места работы и за сколько дней?",
+   "kk": "Жұмыс орнынан анықтаманы неше күнде беруі керек?",
+   "articles": [
+    "62"
+   ],
+   "fact": "пяти рабочих дней|5|бес жұмыс күн",
+   "en": "Must I be given a certificate from my workplace, and in how many days?",
+   "fact_en": "5 / five"
+  },
+  {
+   "id": 35,
+   "ru": "Какие наказания могут применить за нарушение дисциплины?",
+   "kk": "Тәртіп бұзғаным үшін қандай жаза қолдануы мүмкін?",
+   "articles": [
+    "64"
+   ],
+   "fact": "выговор|сөгіс",
+   "en": "What punishments are possible for breaking work discipline?",
+   "fact_en": "reprimand"
+  },
+  {
+   "id": 36,
+   "ru": "Должен ли я писать объяснительную, прежде чем мне дадут выговор?",
+   "kk": "Сөгіс бермес бұрын менен түсініктеме алуы керек пе?",
+   "articles": [
+    "65"
+   ],
+   "fact": "объяснени|түсініктеме",
+   "en": "Do I have to write an explanation before I get a reprimand?",
+   "fact_en": "explanation"
+  },
+  {
+   "id": 37,
+   "ru": "Как долго действует выговор?",
+   "kk": "Сөгістің күші қанша уақытқа созылады?",
+   "articles": [
+    "66"
+   ],
+   "fact": "шести месяцев|6 мес|алты ай",
+   "en": "How long is a reprimand valid?",
+   "fact_en": "6 / six"
+  },
+  {
+   "id": 38,
+   "ru": "Сотрудник пришёл на работу пьяным. Что должен сделать начальник?",
+   "kk": "Қызметкер жұмысқа мас күйінде келді. Бастық не істеуі керек?",
+   "articles": [
+    "48"
+   ],
+   "fact": "отстранить|шеттет",
+   "en": "An employee came to work drunk. What must the manager do?",
+   "fact_en": "suspend / remove / not allow"
+  },
+  {
+   "id": 39,
+   "ru": "Могут ли перевести меня на другую должность без моего согласия?",
+   "kk": "Менің келісімімсіз басқа лауазымға ауыстыруға бола ма?",
+   "articles": [
+    "38",
+    "41",
+    "42"
+   ],
+   "fact": "согласия работника|келісім",
+   "en": "Can I be moved to another position without my consent?",
+   "fact_en": "^(?!\\s*yes\\b).*consent"
+  },
+  {
+   "id": 40,
+   "ru": "Мне хотят поменять график и оклад. За сколько дней должны предупредить?",
+   "kk": "Кестем мен жалақымды өзгерткісі келеді. Неше күн бұрын ескертуі керек?",
+   "articles": [
+    "46"
+   ],
+   "fact": "пятнадцать календарных|15|он бес",
+   "en": "They want to change my schedule and salary. How many days in advance must I be told?",
+   "fact_en": "15 / fifteen"
+  },
+  {
+   "id": 41,
+   "ru": "На какой минимальный срок заключают срочный контракт?",
+   "kk": "Мерзімді шартты ең аз дегенде қандай мерзімге жасайды?",
+   "articles": [
+    "30"
+   ],
+   "fact": "одного года|1 год|бір жыл",
+   "en": "What is the minimum length of a fixed-term contract?",
+   "fact_en": "one year / 1 year / a year"
+  },
+  {
+   "id": 42,
+   "ru": "Какие бумаги нужны, чтобы устроиться на работу?",
+   "kk": "Жұмысқа тұру үшін қандай қағаздар керек?",
+   "articles": [
+    "32"
+   ],
+   "fact": "удостоверение личности|жеке куәлі",
+   "en": "What papers do I need to get a job?",
+   "fact_en": "identity / ID card / passport"
+  },
+  {
+   "id": 43,
+   "ru": "Меня не взяли на работу из-за возраста. Это законно?",
+   "kk": "Жасыма байланысты жұмысқа алмады. Бұл заңды ма?",
+   "articles": [
+    "6",
+    "25"
+   ],
+   "fact": "дискриминаци|кемсіт",
+   "en": "I was not hired because of my age. Is it legal?",
+   "fact_en": "discriminat"
+  },
+  {
+   "id": 44,
+   "ru": "Могут ли запретить мне уйти к конкурентам?",
+   "kk": "Бәсекелестерге жұмысқа ауысуға тыйым салуы мүмкін бе?",
+   "articles": [
+    "29"
+   ],
+   "fact": "неконкуренции|бәсекелес",
+   "en": "Can I be forbidden to go to a competitor?",
+   "fact_en": "compet"
+  },
+  {
+   "id": 45,
+   "ru": "Хочу работать полдня. Это возможно?",
+   "kk": "Жарты күн жұмыс істегім келеді. Мүмкін бе?",
+   "articles": [
+    "70"
+   ],
+   "fact": "неполн|толық емес",
+   "en": "I want to work half a day. Is it possible?",
+   "fact_en": "part-time / part time / incomplete"
+  },
+  {
+   "id": 46,
+   "ru": "Можно ли работать из дома через интернет?",
+   "kk": "Үйден интернет арқылы жұмыс істеуге бола ма?",
+   "articles": [
+    "138"
+   ],
+   "fact": "дистанционн|қашықтан",
+   "en": "Can I work from home through the internet?",
+   "fact_en": "remote / distance"
+  },
+  {
+   "id": 47,
+   "ru": "Могу ли я сам выбирать, во сколько начинать рабочий день?",
+   "kk": "Жұмыс күнін қай уақытта бастайтынымды өзім таңдай аламын ба?",
+   "articles": [
+    "74"
+   ],
+   "fact": "гибк|икемді",
+   "en": "Can I choose myself when to start my working day?",
+   "fact_en": "flexible"
+  },
+  {
+   "id": 48,
+   "ru": "Завод встал не по моей вине. Мне заплатят за это время?",
+   "kk": "Зауыт менің кінәмсіз тоқтап тұр. Сол уақыт үшін маған төлей ме?",
+   "articles": [
+    "112"
+   ],
+   "fact": "пятидесяти процентов|50|елу пайыз",
+   "en": "The factory stopped and it is not my fault. Will I be paid for this time?",
+   "fact_en": "50 / fifty / minimum (wage|salary)"
+  },
+  {
+   "id": 49,
+   "ru": "Я делаю работу за заболевшего коллегу. Положена ли доплата?",
+   "kk": "Ауырып қалған әріптесімнің жұмысын істеп жүрмін. Қосымша ақы тиесілі ме?",
+   "articles": [
+    "111"
+   ],
+   "fact": "доплат|қосымша ақы",
+   "en": "I am doing the work of a sick colleague. Am I entitled to extra pay?",
+   "fact_en": "additional pay / extra pay / surcharge / supplement / additional payment / allowance"
+  },
+  {
+   "id": 50,
+   "ru": "Больничный лист: кто мне его оплачивает?",
+   "kk": "Еңбекке жарамсыздық парағын маған кім төлейді?",
+   "articles": [
+    "133"
+   ],
+   "fact": "работодатель|жұмыс беруші",
+   "en": "Who pays for my sick leave?",
+   "fact_en": "employer"
+  },
+  {
+   "id": 51,
+   "ru": "Можно ли устроить забастовку?",
+   "kk": "Ереуіл жасауға бола ма?",
+   "articles": [
+    "171"
+   ],
+   "fact": "забастовк|ереуіл",
+   "en": "Is it allowed to go on strike?",
+   "fact_en": "strike"
+  },
+  {
+   "id": 52,
+   "ru": "Когда забастовку считают незаконной?",
+   "kk": "Ереуіл қандай жағдайда заңсыз деп саналады?",
+   "articles": [
+    "176"
+   ],
+   "fact": "незаконн|заңсыз",
+   "en": "When is a strike considered illegal?",
+   "fact_en": "illegal / unlawful"
+  },
+  {
+   "id": 53,
+   "ru": "Меня несправедливо уволили. Куда жаловаться сначала?",
+   "kk": "Мені әділетсіз жұмыстан шығарды. Алдымен қайда шағымдануым керек?",
+   "articles": [
+    "159"
+   ],
+   "fact": "согласительн|келісу комиссия",
+   "en": "I was dismissed unfairly. Where do I complain first?",
+   "fact_en": "conciliation / reconciliation"
+  },
+  {
+   "id": 54,
+   "ru": "Сколько у меня времени, чтобы оспорить увольнение?",
+   "kk": "Жұмыстан шығаруға шағымдануға қанша уақытым бар?",
+   "articles": [
+    "160"
+   ],
+   "fact": "один месяц|1 мес|бір ай",
+   "en": "How much time do I have to challenge a dismissal?",
+   "fact_en": "one month / 1 month / a month"
+  },
+  {
+   "id": 55,
+   "ru": "Суд решил, что уволили меня незаконно. Вернут ли меня на работу?",
+   "kk": "Сот мені заңсыз шығарды деп шешті. Мені жұмысқа қайтара ма?",
+   "articles": [
+    "161"
+   ],
+   "fact": "прежн|бұрынғы",
+   "en": "The court decided that my dismissal was illegal. Will I get my job back?",
+   "fact_en": "reinstat / previous / former"
+  },
+  {
+   "id": 56,
+   "ru": "Получил травму на работе. Возместит ли это работодатель?",
+   "kk": "Жұмыста жарақат алдым. Жұмыс беруші оны өтей ме?",
+   "articles": [
+    "122"
+   ],
+   "fact": "возместить|өтеуге",
+   "en": "I was injured at work. Will my employer compensate me?",
+   "fact_en": "compensat"
+  },
+  {
+   "id": 57,
+   "ru": "Я случайно сломал рабочую технику. Сколько с меня могут взять?",
+   "kk": "Жұмыстағы техниканы байқаусызда сындырып алдым. Менен қанша ұстап қалуы мүмкін?",
+   "articles": [
+    "123"
+   ],
+   "fact": "прямой действительный ущерб|нұқсан",
+   "en": "I accidentally broke equipment at work. How much can they charge me?",
+   "fact_en": "actual damage / direct damage / real damage"
+  },
+  {
+   "id": 58,
+   "ru": "Беременной вредно выполнять свою работу. Её могут перевести на более лёгкую?",
+   "kk": "Жүкті әйелге өз жұмысын істеу зиян. Оны жеңілірек жұмысқа ауыстыра ма?",
+   "articles": [
+    "44"
+   ],
+   "fact": "средней заработной платы|орташа жалақы",
+   "en": "The work is harmful for a pregnant woman. Can she be moved to easier work?",
+   "fact_en": "average (salary|wage|earnings|pay) / transfer"
+  },
+  {
+   "id": 59,
+   "ru": "Использую свой ноутбук и машину для работы. Мне компенсируют?",
+   "kk": "Жұмысқа өз ноутбугым мен көлігімді пайдаланамын. Маған өтемақы төлей ме?",
+   "articles": [
+    "129"
+   ],
+   "fact": "компенсационн|өтемақы",
+   "en": "I use my own laptop and car for work. Will I be compensated?",
+   "fact_en": "compensat"
+  },
+  {
+   "id": 60,
+   "ru": "Чем подтвердить стаж, если трудовой книжки нет?",
+   "kk": "Еңбек кітапшасы болмаса, өтілді немен растауға болады?",
+   "articles": [
+    "35"
+   ],
+   "fact": "единого накопительного пенсионного|бірыңғай жинақтаушы",
+   "en": "How can I prove my work experience if I have no employment record book?",
+   "fact_en": "pension / employment contract"
+  },
+  {
+   "id": 61,
+   "ru": "Нанимаю няню домой. Как правильно оформить?",
+   "kk": "Үйге бала күтуші жалдап жатырмын. Қалай дұрыс рәсімдеймін?",
+   "articles": [
+    "136"
+   ],
+   "fact": "домашн|үй жұмыскер",
+   "en": "I am hiring a nanny. How do I do it properly?",
+   "fact_en": "domestic / contract"
+  },
+  {
+   "id": 62,
+   "ru": "Работаю вахтой. Кто обеспечивает жильё и питание?",
+   "kk": "Вахтамен жұмыс істеймін. Тұрғын үй мен тамақты кім қамтамасыз етеді?",
+   "articles": [
+    "135"
+   ],
+   "fact": "работодатель|жұмыс беруші",
+   "en": "I work on a rotational (fly-in fly-out) schedule. Who provides housing and food?",
+   "fact_en": "employer"
+  },
+  {
+   "id": 63,
+   "ru": "Обязательно ли заключать договор на бумаге?",
+   "kk": "Шартты міндетті түрде жазбаша жасау керек пе?",
+   "articles": [
+    "33"
+   ],
+   "fact": "письменной форме|жазбаша",
+   "en": "Must the employment contract be on paper?",
+   "fact_en": "written / writing"
+  },
+  {
+   "id": 64,
+   "ru": "Компания переезжает в другой город и зовёт меня с собой. Что мне оплатят?",
+   "kk": "Компания басқа қалаға көшіп, мені бірге шақырып жатыр. Маған нені төлейді?",
+   "articles": [
+    "128"
+   ],
+   "fact": "переезд|көш",
+   "en": "The company is moving to another city and invites me. What will they pay for?",
+   "fact_en": "moving / relocation / travel / transport"
+  }
+ ],
+ "not_in_code": [
+  {
+   "ru": "Какая ставка подоходного налога в Казахстане?",
+   "kk": "Қазақстанда табыс салығының мөлшерлемесі қандай?",
+   "en": "What is the income tax rate in Kazakhstan?"
+  },
+  {
+   "ru": "Как оформить ипотеку на квартиру?",
+   "kk": "Пәтерге ипотеканы қалай рәсімдеуге болады?",
+   "en": "How do I get a mortgage for a flat?"
+  },
+  {
+   "ru": "Какой штраф за превышение скорости?",
+   "kk": "Жылдамдықты асырғаны үшін қандай айыппұл бар?",
+   "en": "What is the fine for speeding?"
+  },
+  {
+   "ru": "Как зарегистрировать ТОО?",
+   "kk": "ЖШС-ны қалай тіркеуге болады?",
+   "en": "How do I register an LLP company?"
+  },
+  {
+   "ru": "Сколько длится служба в армии?",
+   "kk": "Әскери қызмет қанша уақытқа созылады?",
+   "en": "How long is military service?"
+  },
+  {
+   "ru": "Как подать на развод через суд?",
+   "kk": "Сот арқылы ажырасуға қалай арыз беруге болады?",
+   "en": "How do I file for divorce in court?"
+  },
+  {
+   "ru": "Какие документы нужны для загранпаспорта?",
+   "kk": "Шетелдік паспортқа қандай құжаттар керек?",
+   "en": "What documents do I need for a foreign passport?"
+  },
+  {
+   "ru": "Как вернуть бракованный товар в магазин?",
+   "kk": "Ақауы бар тауарды дүкенге қалай қайтаруға болады?",
+   "en": "How do I return a faulty product to a shop?"
+  },
+  {
+   "ru": "Какая сегодня погода в Алматы?",
+   "kk": "Бүгін Алматыда ауа райы қандай?",
+   "en": "What is the weather in Almaty today?"
+  },
+  {
+   "ru": "Как получить грант в университет?",
+   "kk": "Университетке грантты қалай алуға болады?",
+   "en": "How do I get a university grant?"
+  }
+ ]
+}
